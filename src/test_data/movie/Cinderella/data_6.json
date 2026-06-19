@@ -1,0 +1,28 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "name": "Cinderella",
+    "description": "Cinderella falls for a charming prince at the Wild West Gala, then sets out to find him after he is kidnapped by pirates.",
+    "datePublished": "2012-08-02T07:00:00.000Z",
+    "director": [
+        {
+            "@type": "Person",
+            "name": "Pascal H\u00e9rold"
+        }
+    ],
+    "actor": [
+        {
+            "@type": "Person",
+            "name": "Alexandra Lamy"
+        },
+        {
+            "@type": "Person",
+            "name": "Yolande Moreau"
+        },
+        {
+            "@type": "Person",
+            "name": "Isabelle Nanty"
+        }
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/vTQEwKa7vsPz5bdP26RuWQ/1200x675.jpg"
+}

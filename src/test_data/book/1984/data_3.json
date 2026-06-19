@@ -1,0 +1,26 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Book",
+    "additionalType": "Product",
+    "datePublished": "1949-06-08T00:00:00.000Z",
+    "description": "Descarga y lee el ebook \u201c1984\u201d de George Orwell en Apple\u00a0Books. Experience a world of totalitarian control and government surveillance in George",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Publication122/v4/44/42/a5/4442a5ee-688f-d5a2-4252-159045b35006/1984.jpg/1200x630wz.png",
+    "inLanguage": "en-US",
+    "name": "1984",
+    "numberOfPages": 421,
+    "publisher": "Maroo Publishing",
+    "isPartof": {
+        "@type": "BookSeries",
+        "name": "The Ideal Bookshelf"
+    },
+    "offers": {
+        "@type": "Offer",
+        "price": 2900,
+        "priceCurrency": "CLP",
+        "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+            "merchantReturnDays": 0
+        }
+    }
+}

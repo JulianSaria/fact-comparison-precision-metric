@@ -1,0 +1,64 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Book",
+    "name": "\u0421\u0431\u043e\u0440\u043d\u0438\u043a \u0441\u0442\u0438\u0445\u043e\u0432",
+    "author": {
+        "@type": "Person",
+        "name": "\u042e\u043b\u0438\u044f \u0415\u0432\u0441\u0442\u0440\u0430\u0442\u043e\u0432\u0430"
+    },
+    "url": "https://ridero.ru/books/sbornik_stikhov_5/",
+    "workExample": [
+        {
+            "@type": "Book",
+            "isbn": "978-5-4483-8226-0",
+            "bookFormat": "http://schema.org/EBook",
+            "potentialAction": {
+                "@type": "ReadAction",
+                "target": {
+                    "@type": "EntryPoint",
+                    "actionPlatform": [
+                        "http://schema.org/DesktopWebPlatform",
+                        "http://schema.org/AndroidPlatform"
+                    ]
+                },
+                "expectsAcceptanceOf": {
+                    "@type": "Offer",
+                    "itemCondition": "new",
+                    "Price": 100,
+                    "priceCurrency": "RUB",
+                    "eligibleRegion": {
+                        "@type": "Country",
+                        "name": "RU-RU"
+                    },
+                    "availability": "http://schema.org/InStock"
+                }
+            }
+        },
+        {
+            "@type": "Book",
+            "isbn": "978-5-4483-8226-0",
+            "bookFormat": "http://schema.org/Paperback",
+            "potentialAction": {
+                "@type": "ReadAction",
+                "target": {
+                    "@type": "EntryPoint",
+                    "actionPlatform": [
+                        "http://schema.org/DesktopWebPlatform",
+                        "http://schema.org/AndroidPlatform"
+                    ]
+                },
+                "expectsAcceptanceOf": {
+                    "@type": "Offer",
+                    "itemCondition": "new",
+                    "Price": 469,
+                    "priceCurrency": "RUB",
+                    "eligibleRegion": {
+                        "@type": "Country",
+                        "name": "RU-RU"
+                    },
+                    "availability": "http://schema.org/InStock"
+                }
+            }
+        }
+    ]
+}

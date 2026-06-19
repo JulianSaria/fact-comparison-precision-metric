@@ -1,0 +1,41 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Book",
+    "additionalType": "Product",
+    "datePublished": "1855-03-31T00:00:00.000Z",
+    "description": "Charlotte Bront\u00eb, sous le nom de plume de Currer Bell, signe un roman dont l\u2019h\u00e9ro\u00efne raconte son enfance, sa jeunesse et son entr\u00e9e dans l\u2019\u00e2ge adulte, dans le nord de l\u2019Angleterre entre 1760 et 1820. Cet ouvrage, publi\u00e9 pour la premi\u00e8re fois en 1847, offre une traduction de l\u2019anglais de Mme Leszabei\u2026",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Publication5/v4/66/e9/f3/66e9f356-202e-b272-aa05-34519b440331/coverArt.866c96.jpg/1200x630wz.png",
+    "inLanguage": "fr-FR",
+    "name": "Jane Eyre",
+    "numberOfPages": 465,
+    "publisher": "Public Domain",
+    "offers": {
+        "@type": "Offer",
+        "category": "free",
+        "price": 0,
+        "priceCurrency": "USD",
+        "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+            "merchantReturnDays": 0
+        }
+    },
+    "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": 3.8,
+        "reviewCount": 53
+    },
+    "review": [
+        {
+            "@type": "Review",
+            "author": "Awesomeness223245",
+            "name": "LOVED IT!!!",
+            "reviewBody": "I absolutely adore this book....I have read it like five billion times and I'm still not bored of it.... It is my favorite book of all time. Everyone should read it!",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 5
+            },
+            "datePublished": "2012-07-13T05:33:12.000Z"
+        }
+    ]
+}

@@ -1,0 +1,79 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "name": "Gold",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://fr.web.img2.acsta.net/pictures/17/03/29/09/28/552362.jpg"
+    },
+    "duration": "PT02H01M00S",
+    "genre": [
+        "Aventure",
+        "Drame",
+        "Thriller"
+    ],
+    "description": "Kenny Wells a grandi dans le milieu des chercheurs d\u2019or. Tout comme son p\u00e8re, il n\u2019a pas peur de gravir des montagnes et de creuser le sol pour faire fortune. Mais dans un monde o\u00f9 le simple jeu du hasard peut faire la diff\u00e9rence entre un milliardaire et un loser absolu, on ne peut pas dire que la chance ait souri \u00e0 Kenny. Pourtant, l\u2019homme incarne l\u2019esprit d\u2019entrepreneur par excellence et la foi in\u00e9branlable dans la capacit\u00e9 \u00e0 surmonter tous les obstacles. Il vend donc le peu qu\u2019il lui reste et part \u00e0 l\u2019autre bout de la plan\u00e8te : en Indon\u00e9sie. Il a la conviction qu\u2019il va trouver de l\u2019or dans l\u2019une des jungles les plus denses et les plus terrifiantes du monde : Born\u00e9o. Apr\u00e8s s\u2019\u00eatre associ\u00e9 avec le l\u00e9gendaire g\u00e9ologue Mike Acosta, ils vont devoir affronter ensemble la nature, les institutions financi\u00e8res de Wall Street et les pires complots\u2026",
+    "director": {
+        "@type": "Person",
+        "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=46684.html",
+        "name": "Stephen Gaghan"
+    },
+    "actor": [
+        {
+            "@type": "Person",
+            "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=19334.html",
+            "name": "Matthew McConaughey"
+        },
+        {
+            "@type": "Person",
+            "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=91615.html",
+            "name": "Bryce Dallas Howard"
+        },
+        {
+            "@type": "Person",
+            "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=99627.html",
+            "name": "\u00c9dgar Ram\u00edrez"
+        },
+        {
+            "@type": "Person",
+            "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=126165.html",
+            "name": "Corey Stoll"
+        }
+    ],
+    "creator": [
+        {
+            "@type": "Person",
+            "name": "Patrick Massett"
+        },
+        {
+            "@type": "Person",
+            "name": "John Zinman"
+        }
+    ],
+    "musicBy": {
+        "@type": "Person",
+        "name": "Daniel Pemberton"
+    },
+    "trailer": {
+        "@type": "VideoObject",
+        "name": "Gold Bande-annonce VO",
+        "description": "Gold Bande-annonce VO",
+        "thumbnailUrl": "https://fr.web.img4.acsta.net/r_640_360/videothumbnails/16/10/06/10/36/048629.jpg",
+        "thumbnail": {
+            "@type": "ImageObject",
+            "contentUrl": "https://fr.web.img4.acsta.net/r_640_360/videothumbnails/16/10/06/10/36/048629.jpg"
+        },
+        "uploadDate": "2016-09-08",
+        "duration": "PT00H01M45S",
+        "embedUrl": "https://player.allocine.fr/19564898.html",
+        "url": "https://www.allocine.fr/video/player_gen_cmedia=19564898&amp;cfilm=192826.html"
+    },
+    "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "3,6",
+        "ratingCount": "1872",
+        "reviewCount": "116",
+        "bestRating": "5",
+        "worstRating": "0,5"
+    }
+}

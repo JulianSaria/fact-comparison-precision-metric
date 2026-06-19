@@ -1,0 +1,620 @@
+{
+  "compared_facts": {
+    "actor": {
+      "local_leftover_facts": [
+        {
+          "group_id": 3,
+          "key": "@type",
+          "value": "person"
+        },
+        {
+          "group_id": 3,
+          "key": "url",
+          "value": "https://www.filmstarts.de/personen/621.html"
+        },
+        {
+          "group_id": 3,
+          "key": "name",
+          "value": "ronny"
+        },
+        {
+          "group_id": 3,
+          "key": "name",
+          "value": "cox"
+        }
+      ],
+      "metrics": [
+        [
+          {
+            "entity": "name",
+            "metric": "levenshtein",
+            "value_1": "peter",
+            "value_2": "peter",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "name",
+            "metric": "levenshtein",
+            "value_1": "weller",
+            "value_2": "weller",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "url",
+            "metric": "link",
+            "value_1": "https://www.filmstarts.de/personen/1513.html",
+            "value_2": "https://www.imdb.com/name/nm0000693/",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "@type",
+            "metric": "levenshtein",
+            "value_1": "person",
+            "value_2": "person",
+            "value_metric": 0.0
+          }
+        ],
+        [
+          {
+            "entity": "name",
+            "metric": "levenshtein",
+            "value_1": "nancy",
+            "value_2": "nancy",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "name",
+            "metric": "levenshtein",
+            "value_1": "allen",
+            "value_2": "allen",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "url",
+            "metric": "link",
+            "value_1": "https://www.filmstarts.de/personen/5292.html",
+            "value_2": "https://www.imdb.com/name/nm0000262/",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "@type",
+            "metric": "levenshtein",
+            "value_1": "person",
+            "value_2": "person",
+            "value_metric": 0.0
+          }
+        ],
+        [
+          {
+            "entity": "name",
+            "metric": "levenshtein",
+            "value_1": "dan",
+            "value_2": "dan",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "name",
+            "metric": "levenshtein",
+            "value_1": "o'herlihy",
+            "value_2": "o'herlihy",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "url",
+            "metric": "link",
+            "value_1": "https://www.filmstarts.de/personen/2833.html",
+            "value_2": "https://www.imdb.com/name/nm0641397/",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "@type",
+            "metric": "levenshtein",
+            "value_1": "person",
+            "value_2": "person",
+            "value_metric": 0.0
+          }
+        ]
+      ],
+      "remote_leftover_facts": []
+    },
+    "context": {
+      "local_leftover_facts": [],
+      "metrics": [
+        [
+          {
+            "entity": "default",
+            "metric": "levenshtein",
+            "value_1": "https://schema.org",
+            "value_2": "https://schema.org",
+            "value_metric": 0.0
+          }
+        ]
+      ],
+      "remote_leftover_facts": []
+    },
+    "creator": {
+      "local_leftover_facts": [],
+      "metrics": [
+        [
+          {
+            "entity": "name",
+            "metric": "levenshtein",
+            "value_1": "michael",
+            "value_2": "michael",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "name",
+            "metric": "levenshtein",
+            "value_1": "miner",
+            "value_2": "miner",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "@type",
+            "metric": "levenshtein",
+            "value_1": "person",
+            "value_2": "person",
+            "value_metric": 0.0
+          }
+        ],
+        [
+          {
+            "entity": "name",
+            "metric": "levenshtein",
+            "value_1": "edward",
+            "value_2": "edward",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "name",
+            "metric": "levenshtein",
+            "value_1": "neumeier",
+            "value_2": "neumeier",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "@type",
+            "metric": "levenshtein",
+            "value_1": "person",
+            "value_2": "person",
+            "value_metric": 0.0
+          }
+        ],
+        [
+          {
+            "entity": "@type",
+            "metric": "levenshtein",
+            "value_1": "person",
+            "value_2": "organization",
+            "value_metric": 0.7083333333333334
+          }
+        ]
+      ],
+      "remote_leftover_facts": []
+    },
+    "description": {
+      "local_leftover_facts": [],
+      "metrics": [
+        [
+          {
+            "entity": "default",
+            "metric": "description",
+            "value_1": "die n\u00e4here zukunft in den usa: detroit ist so gut wie pleite, der privatisierungswahn hat selbst vor der polizei nicht halt gemacht. sie wurde vom gro\u00dfkonzern ocp \u00fcbernommen, der das eigentliche sagen in der heruntergekommenen stadt hat. der vorstandsvorsitzende von ocp (dan o\u2019herlihy) plant den bau eines neuen detroits, delta city genannt, aber vorher m\u00fcsste die kriminalit\u00e4tsrate in der stadt massiv gesenkt werden. die ist mittlerweile so hoch, dass polizisten nur noch in schwerer panzerung ihren streifendienst versehen und trotzdem jede woche kollegen beerdigen m\u00fcssen. der ocp-vizepr\u00e4sident, dick jones (ronny cox), pr\u00e4sentiert die l\u00f6sung: ein polizeiroboter soll abhilfe schaffen...",
+            "value_2": "in einem dystopischen und von verbrechen heimgesuchten detroit kehrt ein t\u00f6dlich verwundeter polizist als m\u00e4chtiger cyborg zur\u00fcck, der von versunkenen erinnerungen heimgesucht wird.",
+            "value_metric": 0.9387755102040817
+          }
+        ]
+      ],
+      "remote_leftover_facts": []
+    },
+    "director": {
+      "local_leftover_facts": [],
+      "metrics": [
+        [
+          {
+            "entity": "name",
+            "metric": "levenshtein",
+            "value_1": "paul",
+            "value_2": "paul",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "name",
+            "metric": "levenshtein",
+            "value_1": "verhoeven",
+            "value_2": "verhoeven",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "url",
+            "metric": "link",
+            "value_1": "https://www.filmstarts.de/personen/7863.html",
+            "value_2": "https://www.imdb.com/name/nm0000682/",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "@type",
+            "metric": "levenshtein",
+            "value_1": "person",
+            "value_2": "person",
+            "value_metric": 0.0
+          }
+        ]
+      ],
+      "remote_leftover_facts": []
+    },
+    "duration": {
+      "local_leftover_facts": [],
+      "metrics": [
+        [
+          {
+            "entity": "default",
+            "metric": "duration",
+            "value_1": "PT01H43M00S",
+            "value_2": "PT1H42M",
+            "value_metric": 0.009708737864077669
+          }
+        ]
+      ],
+      "remote_leftover_facts": []
+    },
+    "genre": {
+      "local_leftover_facts": [],
+      "metrics": [
+        [
+          {
+            "entity": "default",
+            "metric": "levenshtein",
+            "value_1": "action",
+            "value_2": "action",
+            "value_metric": 0.0
+          }
+        ],
+        [
+          {
+            "entity": "default",
+            "metric": "levenshtein",
+            "value_1": "krimi",
+            "value_2": "krimi",
+            "value_metric": 0.0
+          }
+        ],
+        [
+          {
+            "entity": "default",
+            "metric": "abbreviation",
+            "value_1": "sci-fi",
+            "value_2": "science-fiction",
+            "value_metric": 0.0
+          }
+        ]
+      ],
+      "remote_leftover_facts": []
+    },
+    "image": {
+      "local_leftover_facts": [],
+      "metrics": [
+        [
+          {
+            "entity": "default",
+            "metric": "link",
+            "value_1": "https://m.media-amazon.com/images/M/MV5BZTdiMzBlMDMtOWY1NS00YTI0LWIzNTgtM2ZiYWUxM2FhMzhkXkEyXkFqcGdeQXVyNjkwOTQ4MDE@._V1_.jpg",
+            "value_2": "https://de.web.img3.acsta.net/medias/nmedia/18/76/15/30/19279285.jpg",
+            "value_metric": 0.0
+          }
+        ]
+      ],
+      "remote_leftover_facts": []
+    },
+    "name": {
+      "local_leftover_facts": [],
+      "metrics": [
+        [
+          {
+            "entity": "default",
+            "metric": "abbreviation",
+            "value_1": "robo",
+            "value_2": "robocop",
+            "value_metric": 0.0
+          }
+        ]
+      ],
+      "remote_leftover_facts": []
+    },
+    "trailer": {
+      "local_leftover_facts": [],
+      "metrics": [
+        [
+          {
+            "entity": "thumbnail:@type",
+            "metric": "levenshtein",
+            "value_1": "imageobject",
+            "value_2": "imageobject",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "thumbnail:contentUrl",
+            "metric": "link",
+            "value_1": "https://de.web.img3.acsta.net/r_640_360/videothumbnails/22/01/13/13/13/4027133.jpg",
+            "value_2": "https://m.media-amazon.com/images/m/mv5bzwjhmwuzmtmtm2flny00ndfhltk5otctnwiwmdazyme0owm4xkeyxkfqcgdeqw1yb3nzzxi@._v1_.jpg",
+            "value_metric": 0.0
+          }
+        ],
+        [
+          {
+            "entity": "embedUrl",
+            "metric": "link",
+            "value_1": "https://player.filmstarts.de/19231615.html",
+            "value_2": "https://www.imdb.com/video/imdb/vi2038694169",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "thumbnailUrl",
+            "metric": "link",
+            "value_1": "https://de.web.img3.acsta.net/r_640_360/videothumbnails/22/01/13/13/13/4027133.jpg",
+            "value_2": "https://m.media-amazon.com/images/m/mv5bzwjhmwuzmtmtm2flny00ndfhltk5otctnwiwmdazyme0owm4xkeyxkfqcgdeqw1yb3nzzxi@._v1_.jpg",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "uploadDate",
+            "metric": "levenshtein",
+            "value_1": "2011-07-01",
+            "value_2": "2008-04-11t15:54:12z",
+            "value_metric": 0.7
+          },
+          {
+            "entity": "duration",
+            "metric": "duration",
+            "value_1": "pt00h01m39s",
+            "value_2": "pt31s",
+            "value_metric": 0.6868686868686869
+          },
+          {
+            "entity": "@type",
+            "metric": "levenshtein",
+            "value_1": "videoobject",
+            "value_2": "videoobject",
+            "value_metric": 0.0
+          },
+          {
+            "entity": "description",
+            "metric": "description",
+            "value_1": "robocop trailer ov",
+            "value_2": "in a dystopic and crime-ridden detroit a terminally wounded cop returns to the force as a powerful cyborg haunted by submerged memories. ",
+            "value_metric": 1.0
+          },
+          {
+            "entity": "name",
+            "metric": "levenshtein",
+            "value_1": "robocop trailer ov",
+            "value_2": "robocop (1987)",
+            "value_metric": 0.5555555555555556
+          },
+          {
+            "entity": "url",
+            "metric": "link",
+            "value_1": "https://www.filmstarts.de/kritiken/3085/trailer/19231615.html",
+            "value_2": "https://www.imdb.com/video/vi2038694169/",
+            "value_metric": 0.0
+          }
+        ]
+      ],
+      "remote_leftover_facts": []
+    },
+    "type": {
+      "local_leftover_facts": [],
+      "metrics": [
+        [
+          {
+            "entity": "default",
+            "metric": "levenshtein",
+            "value_1": "Movie",
+            "value_2": "Movie",
+            "value_metric": 0.0
+          }
+        ]
+      ],
+      "remote_leftover_facts": []
+    }
+  },
+  "local_missing_facts": {
+    "contentRating": {
+      "local_leftover_facts": [],
+      "metrics": [],
+      "remote_leftover_facts": [
+        {
+          "group_id": 0,
+          "key": "default",
+          "value": "r"
+        }
+      ]
+    },
+    "datePublished": {
+      "local_leftover_facts": [],
+      "metrics": [],
+      "remote_leftover_facts": [
+        {
+          "group_id": 0,
+          "key": "default",
+          "value": "1988-01-07"
+        }
+      ]
+    },
+    "keyword": {
+      "local_leftover_facts": [],
+      "metrics": [],
+      "remote_leftover_facts": [
+        {
+          "group_id": 0,
+          "key": "default",
+          "value": "roboter,police,cyborg,graphic violence,robocop"
+        }
+      ]
+    },
+    "review": {
+      "local_leftover_facts": [],
+      "metrics": [],
+      "remote_leftover_facts": [
+        {
+          "group_id": 0,
+          "key": "@type",
+          "value": "review"
+        },
+        {
+          "group_id": 1,
+          "key": "itemReviewed:@type",
+          "value": "movie"
+        },
+        {
+          "group_id": 1,
+          "key": "itemReviewed:url",
+          "value": "https://www.imdb.com/title/tt0093870/"
+        },
+        {
+          "group_id": 1,
+          "key": "author:@type",
+          "value": "person"
+        },
+        {
+          "group_id": 1,
+          "key": "author:name",
+          "value": "theo robertson"
+        },
+        {
+          "group_id": 0,
+          "key": "dateCreated",
+          "value": "2014-02-08"
+        },
+        {
+          "group_id": 0,
+          "key": "inLanguage",
+          "value": "english"
+        },
+        {
+          "group_id": 0,
+          "key": "name",
+          "value": "80s classic that didn't need remaking"
+        },
+        {
+          "group_id": 0,
+          "key": "reviewBody",
+          "value": "in a crime ridden detroit of the near future a corporate company ocp has the answer to fighting crime - invent a new type of policeman who won't go on strike . after the death of a policeman called murphy they stick his body in to a metal shell . murphy however can still remember a time when he was human \n\ni once did an evening film course called talking pictures which would involve watching a film then having a two hour group discussion on the film . i saw the filmography before the class started and the vast majority would be art house foreign cinema . the one exception was robocop and i knew instantly this was the one that was going to split the group right down the middle in to love it or hate it with no in between . true to form this how things worked out . most the class despised it wondering why the class had to watch such a cartoonish commercial film . i however did state i loved it and considered it to be the third best sf movie of the 1980s behind the terminator and aliens \n\nwhat makes robocop such a cerebral enjoyable film is the uncommon mix of social satire and no holds barred verhoeven excess . while \" greed is good \" to a certain extent the idea of corporate capitalism is something to be rejected . a small self elected clique ruling over the universe in order to maximise profits is a bad mix of capitalism meets self serving communism . not so much a mixed economic system but more a combination of greedy speculators from one system being merged with the unthinking party loyalty of the other system . it's greed for money plus greed for power which is a marriage made in hell and being dead isn't enough to make you escape the clutches of ocp and the film revolves around the human element of murphy remembering who he once was and it's this that is at the core of the movie \n\nof course verhoeven isn't a director who does sentimental mawkish stuff and i doubt if the audience was wanting to see a walt disney film . what they were wanting to see was bad things happen to very bad people and you can't help cheering as criminals get killed , maimed , mutilated and in one case melted . it's a violent film but one that is so cartoonish that the violence is not to be taken seriously , a fact reflected in the loud slightly unrealistic acting style . this attitude wasn't enough to stop its british network premiere on itv becoming farcical with a tv version being broadcast with notorious lines like \" you gonna be a bad mother crusher \" along with key scenes like the ones with mister melty conspicuous by their absence \n\nthere is of course a new version of robocop hitting the cinema this week but is a film i have no interest in watching judging by the clips i've seen of it . it's strange to think that another verhoeven classic total recall was also recently remade . as it stands the original robocop remains one of the greatest genre films from the 1980s containing wit , satire and enjoyably mean carnage"
+        },
+        {
+          "group_id": 1,
+          "key": "reviewRating:@type",
+          "value": "rating"
+        },
+        {
+          "group_id": 1,
+          "key": "reviewRating:worstRating",
+          "value": "1"
+        },
+        {
+          "group_id": 1,
+          "key": "reviewRating:bestRating",
+          "value": "10"
+        },
+        {
+          "group_id": 1,
+          "key": "reviewRating:ratingValue",
+          "value": "8"
+        }
+      ]
+    },
+    "url": {
+      "local_leftover_facts": [],
+      "metrics": [],
+      "remote_leftover_facts": [
+        {
+          "group_id": 0,
+          "key": "default",
+          "value": "https://www.imdb.com/title/tt0093870/"
+        }
+      ]
+    }
+  },
+  "not_compared_facts": {
+    "aggregateRating": {
+      "local_leftover_facts": [
+        {
+          "group_id": 0,
+          "key": "@type",
+          "value": "aggregaterating"
+        },
+        {
+          "group_id": 0,
+          "key": "ratingValue",
+          "value": "4,0"
+        },
+        {
+          "group_id": 0,
+          "key": "ratingCount",
+          "value": "301"
+        },
+        {
+          "group_id": 0,
+          "key": "reviewCount",
+          "value": "10"
+        },
+        {
+          "group_id": 0,
+          "key": "bestRating",
+          "value": "5"
+        },
+        {
+          "group_id": 0,
+          "key": "worstRating",
+          "value": "0,5"
+        }
+      ],
+      "metrics": [],
+      "remote_leftover_facts": [
+        {
+          "group_id": 0,
+          "key": "@type",
+          "value": "aggregaterating"
+        },
+        {
+          "group_id": 0,
+          "key": "ratingCount",
+          "value": "283018"
+        },
+        {
+          "group_id": 0,
+          "key": "bestRating",
+          "value": "10"
+        },
+        {
+          "group_id": 0,
+          "key": "worstRating",
+          "value": "1"
+        },
+        {
+          "group_id": 0,
+          "key": "ratingValue",
+          "value": "7.6"
+        }
+      ]
+    }
+  },
+  "remote_missing_facts": {
+    "musicBy": {
+      "local_leftover_facts": [
+        {
+          "group_id": 0,
+          "key": "@type",
+          "value": "person"
+        },
+        {
+          "group_id": 0,
+          "key": "name",
+          "value": "basil poledouris"
+        }
+      ],
+      "metrics": [],
+      "remote_leftover_facts": []
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "name": "Aladdin",
+    "description": "Lovable street urchin Aladdin teams up with a powerful, wisecracking Genie to save the kingdom of Agrabah, and its beautiful princess Jasmine from the\u2026",
+    "datePublished": "2019-05-24T07:00:00.000Z",
+    "director": [
+        {
+            "@type": "Person",
+            "name": "Guy Ritchie"
+        }
+    ],
+    "actor": [
+        {
+            "@type": "Person",
+            "name": "Will Smith"
+        },
+        {
+            "@type": "Person",
+            "name": "Mena Massoud"
+        },
+        {
+            "@type": "Person",
+            "name": "Naomi Scott"
+        }
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/TcEfx9MISHMVe7JDnCJXrA/1200x675mf.jpg"
+}

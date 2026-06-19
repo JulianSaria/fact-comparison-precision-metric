@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+input[type="file"] {
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+.data {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.data th, .data td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: left;
+}
+
+.data th {
+    background-color: #f2f2f2;
+}
+
+.data .value-green {
+    background-color: lightgreen;
+}
+
+.data .value-yellow {
+    background-color: coral;
+}
+
+.data .value-red {
+    background-color: lightcoral;
+}
+
+.data .value-lightred {
+    background-color: lightpink;
+}

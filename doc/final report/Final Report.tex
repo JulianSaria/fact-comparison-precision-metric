@@ -1,0 +1,106 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+
+\title{Final Report}
+\author{Julian Saria }
+\date{June 2024}
+
+\begin{document}
+
+\maketitle
+
+\section{Project Definition }
+
+The goal of this project is to develop a rule-based Precision Metric Manager designed to compare two sets of facts. This tool reads in two fact sets, which contain facts extracted from different web pages, and computes precision metrics between them. It evaluates and assigns metrics to matching facts, highlights discrepancies, and identifies facts missing from either set. The output is a JSON file that can serve as middleware, providing an evaluation of the matching accuracy and completeness of the fact sets.
+
+\section{Use Cases}
+\begin{enumerate}
+    \item Identifying inconsistencies or missing data.
+    \item evaluate metrics on matching facts
+\end{enumerate}
+
+
+\section{Dependencies/Technology Stack}
+\subsection{Python}
+Python is a widely recognized and well-established programming language, renowned for its flexibility and extensive library support. In this project, Python was utilized for implementing all business logic, including tokenization, normalization, and the comparison of token groups to evaluate metrics.
+
+\subsection{Flask}
+Flask is a Python library that simplifies the process of creating APIs. In this project, Flask was used to develop the necessary endpoints, enabling users to evaluate and compare two fact sets through a simple API.
+
+
+\subsection{Technology Stack}
+Frontend: Html/Json  \newline
+Backend: Flask, Python  \newline
+
+Html and Json-Responses are used in the frontend, while Python is used for every single backend task.
+
+\section{System Design / Architecture}
+\begin{figure}[hbt!]
+    \centering
+    \includegraphics[width=1.0\textwidth] {Pipeline.png}
+    \caption{System Architecture}
+    \label{fig:pipeline}
+\end{figure}
+
+Each fact from the factsets is treated independently and for every fact a function for comparison is defined that can be adapted depending on the type of the fact. Every function has the same logical procedure that is shown in the System Design (Figure \ref{fig:pipeline}). The first step is tokenization of the facts, followed by normalizing and in the end for every group of tokens a metric is evaluated.
+
+\section{Tokenization}
+
+\begin{figure}[hbt!]
+    \centering
+    \includegraphics[width=1.0\textwidth] {tokenize.png}
+    \caption{System Architecture}
+    \label{fig:tokenize}
+\end{figure}
+
+For Tokenization a tokenize function (Figure \ref{fig:tokenize}) is designed to break down various types of input objects into smaller units called tokens, which are easier to analyze and compare. The function accepts an object that can be a string, dictionary, list, or any other type that can be tokenized, along with additional parameters for group and key identifiers that are crucial for later comparison and a boolean indicating whether to split strings into smaller tokens.
+
+It uses a series of predefined tokenization functions — tokenize string, tokenize dict, tokenize list, and tokenize default — to process the input object. Each of these functions is tailored to handle specific types of objects, and the tokenize function applies them sequentially to the input. If one of these functions successfully tokenizes the object, the resulting tokens are immediately returned. If none of the functions can handle the input, the function raises a TokenizationError (which should not happen). This process ensures that input data, regardless of its format, can be broken down into tokens for further processing such as normalization and comparison.
+
+\section{Normalization}
+
+The normalization function processes an input string to prepare it for analysis by applying various normalization techniques. After successfully tokenizing the input string, it proceeds to apply the following normalization methods based on the specified parameters:
+
+Lowercasing: If the lowercase parameter is set to True, each token is converted to lowercase to ensure case consistency.
+
+HTML Entity Decoding: If the html decode parameter is True, HTML entities within the tokens are decoded into their corresponding characters.
+
+Removing Special Characters: If the remove special characters parameter is True, specified special characters (such as commas and hyphens) are removed from each token.
+
+Removing Stop Words: If the remove stop words parameter is True, common stop words (words that are often removed during text processing because they carry little semantic value) are filtered out from the tokens using the Natural Language Toolkit (NLTK).
+
+
+Finally, the function returns the list of normalized tokens. This process ensures that the text data is in a standardized format, facilitating easier comparison and analysis.
+
+\section{Group Comparison And Metric Extraction}
+
+\begin{figure}[hbt!]
+    \centering
+    \includegraphics[width=1.0\textwidth] {compare_groups.png}
+    \caption{System Architecture}
+    \label{fig:compare_groups}
+\end{figure}
+
+The compare groups function (Figure \ref{fig:compare_groups}) is designed to compare two sets of tokens,  based on specified metrics. The function uses a recursive approach to compare token groups and determine matching pairs. Here is a step-by-step explanation of what the function does:
+
+At the beginning, the function initializes sets for matched and blacklisted indices, and a list to store comparison metrics. The tokens from both lists are grouped by their group id. Within each group, tokens are further grouped by their keys. Then, it uses a step-based approach to navigate through the token groups. Each step adjusts the indices of the token groups being compared. When comparing there are two cases:
+Either a new metric is found, which means the tokens that belong to the current groups are removed from both lists, and the new metric is appended to the list of metrics. Then a new set of tokens is evaluated for the next comparison step.
+Or no new metric is found. In this case the function adjusts the step and threshold values to explore other groups.  
+The function calls itself recursively until all tokens are compared or the threshold exceeds 1.1.
+This ensures that the function continues to compare token groups until no more matches can be found or the comparison threshold becomes too high.
+The function returns a list of comparison metrics containing the results of the comparisons, showing how closely the token groups match based on the specified metrics.
+
+
+\section{Encountered Problems / Limitations}
+Finding the right metric for every key was not an easy task. Sometimes metrics will match, even though it is "wrong". For example the abbreviation metric will look if a word is a subset of another word, which can also happen in special cases, where it is obviously not an abbreviation. So it might need manual approval of the metrics. Also at the moment it you can set each function for each key/fact manual, but it has to be done directly in the code.
+
+
+\section{Reflection / Lesson Learned}
+Rule-based approaches excel at "simple" tasks. The issue with them is that there are usually many special cases and you just simply are limited and cannot catch every special case, so I ended up to model it to catch the most frequent cases. The advantage of it that it is not a black box and easy to adapt and change, compared to machine learning approaches. 
+
+
+\section{Future Work}
+Making use of more Natural Language Processing techniques, as for now only stop word removal is used and some kind of regular expression parsing. Could be improved to also consider lemminzation and stemming for words to make then even more comparable, for example in the description fact.
+
+
+\end{document}

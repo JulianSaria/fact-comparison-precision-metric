@@ -1,0 +1,42 @@
+{
+    "@context": "https://schema.org",
+    "name": "Gold",
+    "@type": "Movie",
+    "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://ak.sv/movie/5832/gold",
+        "url": "https://ak.sv/movie/5832/gold",
+        "description": "\u0645\u0634\u0627\u0647\u062f\u0629 \u0648 \u062a\u062d\u0645\u064a\u0644 \u0641\u064a\u0644\u0645 Gold \u062d\u064a\u062b \u064a\u0643\u062a\u0634\u0641 \u0631\u062c\u0644\u0627\u0646 \u0623\u0643\u0628\u0631 \u0643\u062a\u0644\u0629 \u0635\u0644\u0628\u0629 \u0645\u0646 \u0627\u0644\u0630\u0647\u0628 \u062a\u0645 \u0627\u0644\u0639\u062b\u0648\u0631 \u0639\u0644\u064a\u0647\u0627 \u0639\u0644\u0649 \u0627\u0644\u0625\u0637\u0644\u0627\u0642 \u060c \u064a\u062c\u0628 \u0639\u0644\u064a\u0647\u0645\u0627 \u0625\u064a\u062c\u0627\u062f \u0637\u0631\u064a\u0642\u0629 \u0644\u0644\u062a\u0646\u0642\u064a\u0628 \u0639\u0646\u0647\u0627",
+        "articleBody": "<p>\u0639\u0646\u062f\u0645\u0627 \u064a\u0643\u062a\u0634\u0641 \u0631\u062c\u0644\u0627\u0646 \u0623\u0643\u0628\u0631 \u0643\u062a\u0644\u0629 \u0635\u0644\u0628\u0629 \u0645\u0646 \u0627\u0644\u0630\u0647\u0628 \u062a\u0645 \u0627\u0644\u0639\u062b\u0648\u0631 \u0639\u0644\u064a\u0647\u0627 \u0639\u0644\u0649 \u0627\u0644\u0625\u0637\u0644\u0627\u0642 \u060c \u064a\u062c\u0628 \u0639\u0644\u064a\u0647\u0645\u0627 \u0625\u064a\u062c\u0627\u062f \u0637\u0631\u064a\u0642\u0629 \u0644\u0644\u062a\u0646\u0642\u064a\u0628 \u0639\u0646\u0647\u0627</p>"
+    },
+    "headline": "Gold",
+    "image": [
+        "https://img.downet.net/uploads/YUVlb.jpg",
+        "https://img.downet.net/thumb/400x300/uploads/YUVlb.jpg",
+        "https://img.downet.net/thumb/800x450/uploads/YUVlb.jpg"
+    ],
+    "datePublished": "2022-01-25T21:45:00+02:00",
+    "dateModified": "2022-01-25T22:03:18+02:00",
+    "author": {
+        "@type": "Person",
+        "name": "\u0627\u0643\u0648\u0627\u0645"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "\u0627\u0643\u0648\u0627\u0645",
+        "logo": {
+            "@type": "ImageObject",
+            "url": "https://ak.sv/style/assets/images/logo.png"
+        }
+    },
+    "director": {
+        "@type": "Person",
+        "name": "none"
+    },
+    "AggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "7.2",
+        "bestRating": "10",
+        "ratingCount": 23937
+    }
+}

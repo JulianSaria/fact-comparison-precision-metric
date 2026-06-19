@@ -1,0 +1,45 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "name": "Whitney",
+    "description": "\"I Wanna Dance with Somebody\", \"One Moment in Time\" und \"'My Love is Your Love\" - \"Whitney Houston - Songs f\u00fcr die Ewigkeit\" erz\u00e4hlt die Geschichte hinter den Hits der sechsfachen Grammy-Gewinnerin und zeichnet ihre pers\u00f6nliche und musikalische Entwicklung. Wie wurde Houston zur Musikikone, die die Popmusik immer wieder neu definierte und ver\u00e4nderte? Produzenten, Songwriter, Background-S\u00e4nger, Session-Musiker, Choreographen, Journalisten und Branchenexperten kommen zu Wort.",
+    "dateCreated": "2023-01-01 08:24:06",
+    "url": "https://www.kinoheld.de/movie/whitney-huston-omu",
+    "duration": "PT120M",
+    "image": "https://media.kinoheld.de/images/film/whitney-40501.v1.jpg",
+    "datePublished": "2018-09-20 00:00:00",
+    "directors": [
+        {
+            "@type": "Person",
+            "name": "Kevin MacDonald",
+            "url": "https://www.kinoheld.de/person/kevin-macdonald"
+        }
+    ],
+    "actors": [
+        {
+            "@type": "Person",
+            "name": "Whitney Houston",
+            "url": "https://www.kinoheld.de/person/whitney-houston"
+        },
+        {
+            "@type": "Person",
+            "name": "Ellen White",
+            "url": "https://www.kinoheld.de/person/ellen-white"
+        },
+        {
+            "@type": "Person",
+            "name": "Michael Houston",
+            "url": "https://www.kinoheld.de/person/michael-houston"
+        },
+        {
+            "@type": "Person",
+            "name": "Cissy Houston",
+            "url": "https://www.kinoheld.de/person/cissy-houston"
+        }
+    ],
+    "genre": [
+        "https://www.kinoheld.de/genre/dokumentarfilm",
+        "https://www.kinoheld.de/genre/musik",
+        "https://www.kinoheld.de/genre/biographie"
+    ]
+}

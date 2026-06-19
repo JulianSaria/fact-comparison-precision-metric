@@ -1,0 +1,64 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Book",
+    "name": "\u0421\u0442\u0438\u0445\u0438",
+    "author": {
+        "@type": "Person",
+        "name": "\u041d\u0438\u043d\u0430 \u0413\u043e\u0440\u0448\u0435\u043d\u0438\u043d\u0430"
+    },
+    "url": "https://ridero.ru/books/stikhi_62/",
+    "workExample": [
+        {
+            "@type": "Book",
+            "isbn": "978-5-4485-5674-6",
+            "bookFormat": "http://schema.org/EBook",
+            "potentialAction": {
+                "@type": "ReadAction",
+                "target": {
+                    "@type": "EntryPoint",
+                    "actionPlatform": [
+                        "http://schema.org/DesktopWebPlatform",
+                        "http://schema.org/AndroidPlatform"
+                    ]
+                },
+                "expectsAcceptanceOf": {
+                    "@type": "Offer",
+                    "itemCondition": "new",
+                    "Price": 152,
+                    "priceCurrency": "RUB",
+                    "eligibleRegion": {
+                        "@type": "Country",
+                        "name": "RU-RU"
+                    },
+                    "availability": "http://schema.org/InStock"
+                }
+            }
+        },
+        {
+            "@type": "Book",
+            "isbn": "978-5-4485-5674-6",
+            "bookFormat": "http://schema.org/Paperback",
+            "potentialAction": {
+                "@type": "ReadAction",
+                "target": {
+                    "@type": "EntryPoint",
+                    "actionPlatform": [
+                        "http://schema.org/DesktopWebPlatform",
+                        "http://schema.org/AndroidPlatform"
+                    ]
+                },
+                "expectsAcceptanceOf": {
+                    "@type": "Offer",
+                    "itemCondition": "new",
+                    "Price": 499,
+                    "priceCurrency": "RUB",
+                    "eligibleRegion": {
+                        "@type": "Country",
+                        "name": "RU-RU"
+                    },
+                    "availability": "http://schema.org/InStock"
+                }
+            }
+        }
+    ]
+}

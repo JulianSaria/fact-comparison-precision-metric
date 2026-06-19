@@ -1,0 +1,33 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "Dubliners",
+    "image": [
+        "https://cdn.bkmkitap.com/dubliners-447749-12600446-44-O.jpg"
+    ],
+    "bookFormat": "http://schema.org/Paperback",
+    "inLanguage": "Turkish",
+    "numberOfPages": "278",
+    "description": "Dubliners is a collection of vignettes of Dublin life at the end of the 19th Century written, by Joyce\u2019s own admission, in a manner that captures some of the unhappiest moments of life. Some of the dominant themes include lost innocence, missed opportunities and an inability to escape one\u2019s circumstances.Joyce\u2019s intention in writing Dubliners, in his own words, was to write a chapter of the moral history of his country, and he chose Dublin for the scene because that city seemed to him to be the centre of paralysis. He tried to present the stories under four different aspects: childhood, adolescence, maturity and public life.\u2018The Sisters\u2019, \u2018An Encounter\u2019 and \u2018Araby\u2019 are stories from childhood. \u2018Eveline\u2019, \u2018After the Race\u2019, \u2018Two Gallants\u2019 and \u2018The Boarding House\u2019 are stories from adolescence. \u2018A Little Cloud\u2019, \u2018Counterparts\u2019, \u2018Clay\u2019 and \u2018A Painful Case\u2019 are all stories concerned with mature life. Stories from public life are \u2018Ivy Day in the Committee Room\u2019 and \u2018A Mother and Grace\u2019. \u2018The Dead\u2019 is the last story in the collection and probably Joyce\u2019s greatest. It stands alone and, as the title would indicate, is concerned with death.",
+    "isbn": "9786057941640",
+    "publisher": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Urzeni Yay\u0131nc\u0131l\u0131k"
+    },
+    "author": {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "James Joyce"
+    },
+    "offers": {
+        "@context": "https://schema.org",
+        "@type": "Offer",
+        "url": "https://www.bkmkitap.com/dubliners-447749",
+        "priceCurrency": "TRY",
+        "price": "107.80",
+        "priceValidUntil": "2024-05-23",
+        "availability": "https://schema.org/OutOfStock",
+        "itemCondition": "https://schema.org/NewCondition"
+    }
+}

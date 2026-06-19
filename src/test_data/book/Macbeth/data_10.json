@@ -1,0 +1,33 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "Macbeth",
+    "image": [
+        "https://cdn.bkmkitap.com/macbeth-9373207-52-O.jpg"
+    ],
+    "bookFormat": "http://schema.org/Paperback",
+    "inLanguage": "Turkish",
+    "numberOfPages": "113",
+    "description": "ActiScene I. An open Place. Thunder and Lightning. Enter three Witches. F\u0131rst W\u0131tch. When shall we three meet again? In thun\u00adder, lightning, or in rain? Second W\u0131tch. When the hurlyburly\u2019s done, When the battle\u2019s lost and won. Th\u0131rd W\u0131tch. That will be ere the set of sun. F\u0131rst W\u0131tch. Where the place? Second W\u0131tch. Upon the heath.",
+    "isbn": "9786257645232",
+    "publisher": {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Platanus Publishing"
+    },
+    "author": {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "William Shakespeare"
+    },
+    "offers": {
+        "@context": "https://schema.org",
+        "@type": "Offer",
+        "url": "https://www.bkmkitap.com/macbeth",
+        "priceCurrency": "TRY",
+        "price": "155.44",
+        "priceValidUntil": "2024-05-23",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition"
+    }
+}

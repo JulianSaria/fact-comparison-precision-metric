@@ -1,0 +1,65 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "name": "Emma",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://fr.web.img4.acsta.net/medias/nmedia/18/85/75/27/19803529.jpg"
+    },
+    "duration": "PT01H30M00S",
+    "genre": "Drame",
+    "description": "Pierre a donn\u00e9 plusieurs belles-m\u00e8res \u00e0 ses deux enfants, J\u00e9r\u00f4me et Emma. J\u00e9r\u00f4me est le fils de Nina, sa premi\u00e8re femme, et Emma la fille de L\u00e9a, la deuxi\u00e8me. Pierre s\u2019est remari\u00e9 une troisi\u00e8me fois, avec Ir\u00e8ne. Ils ont une petite fille, Lola.Ir\u00e8ne est une belle-m\u00e8re terriblement parfaite. Pierre un p\u00e8re qui semble indestructible. Emma est une jeune fille s\u00e9rieuse et inqui\u00e8te, dont le malaise ne se manifeste pas dans la provocation et le go\u00fbt du risque, comme chez son demi-fr\u00e8re J\u00e9r\u00f4me. Elle se tait, elle observe, elle pense souvent \u00e0 la mort : est-ce que c\u2019est comme l\u2019ennui, comme le sommeil, ou comme rien ?Dans la maison de vacances au bord de la mer, comme chaque \u00e9t\u00e9, J\u00e9r\u00f4me est arriv\u00e9 avec Vincent. Emma et Vincent se connaissent depuis l\u2019enfance. Cet \u00e9t\u00e9 l\u00e0, tout change\u2026",
+    "director": {
+        "@type": "Person",
+        "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=66061.html",
+        "name": "Alain Tasma"
+    },
+    "actor": [
+        {
+            "@type": "Person",
+            "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=185938.html",
+            "name": "Rebecca Marder"
+        },
+        {
+            "@type": "Person",
+            "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=13613.html",
+            "name": "Eric Caravaca"
+        },
+        {
+            "@type": "Person",
+            "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=5947.html",
+            "name": "Julie Gayet"
+        },
+        {
+            "@type": "Person",
+            "url": "https://www.allocine.fr/personne/fichepersonne_gen_cpersonne=13965.html",
+            "name": "Maria Pac\u00f4me"
+        }
+    ],
+    "creator": [
+        {
+            "@type": "Person",
+            "name": "Alain Tasma"
+        },
+        {
+            "@type": "Person",
+            "name": "Pascale Breton"
+        },
+        {
+            "@type": "Person",
+            "name": "Sophie Tasma"
+        }
+    ],
+    "musicBy": {
+        "@type": "Person",
+        "name": "Nicolas Errera"
+    },
+    "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "3,2",
+        "ratingCount": "23",
+        "reviewCount": "1",
+        "bestRating": "5",
+        "worstRating": "0,5"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Book",
+    "name": "1984",
+    "author": "Orwell, George",
+    "publisher": "Plume",
+    "isbn": "978-0-452-26293-5",
+    "offers": {
+        "@type": "Offer",
+        "price": "294.00",
+        "url": "https://pendulo.com/libro/1984_263685",
+        "availability": "http://schema.org/InStock",
+        "priceCurrency": "MXN"
+    },
+    "description": " Written 70 years ago, 1984 was George Orwell\u2019s chilling prophecy about the future. And while 1984 has come and gone, his dystopian vision of a government that will do anything to control the narrative is timelier than ever...\u00b7 Nominated as one of America\u2019s best-loved novels by PBS\u2019s The Great American Read \u00b7\u201cThe Party told you to reject the evidence of your eyes and ears. It was their final, most essential command.\u201dWinston Smith toes the Party line, rewriting history to satisfy the demands of the Ministry of Truth. With each lie he writes, Winston grows to hate the Party that seeks power for its own sake and persecutes those who dare to commit thoughtcrimes. But as he starts to think for himself, Winston can\u2019t escape the fact that Big Brother is always watching...A startling and haunting vision of the world, 1984 is so powerful that it is completely convincing from start to finish. No one can deny the influence of this novel, its hold on the imaginations of multiple generations of readers, or the resiliency of its admonitions\u2014a legacy that seems only to grow with the passage of time.synopsis may belong to another edition of this title. ",
+    "image": "https://pendulo.com/imagenes/9780452/978045226293.GIF"
+}

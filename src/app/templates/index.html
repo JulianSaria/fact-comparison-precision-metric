@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Files</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <h1>Upload JSON Files</h1>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <div>
+            <label for="file1">File 1:</label>
+            <input type="file" id="file1" name="file1" required>
+        </div>
+        <div>
+            <label for="file2">File 2:</label>
+            <input type="file" id="file2" name="file2" required>
+        </div>
+        <button type="submit">Compare Files</button>
+    </form>
+</body>
+</html>

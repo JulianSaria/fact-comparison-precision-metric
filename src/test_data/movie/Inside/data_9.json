@@ -1,0 +1,13 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "name": "Inside",
+    "image": "https://media.timeout.com/images/103945124/image.jpg",
+    "thumbnailUrl": "https://media.timeout.com/images/103945124/320/210/image.jpg",
+    "duration": "PT1H40M",
+    "keywords": [
+        "Cine",
+        "Categor\u00edas: Cine"
+    ],
+    "articleSection": "Global"
+}

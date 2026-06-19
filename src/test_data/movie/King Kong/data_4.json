@@ -1,0 +1,28 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "name": "King Kong",
+    "description": "Den Oscar\u00ae-bel\u00f6nade regiss\u00f6ren Peter Jackson (Sagan om ringen-trilogin) bjuder p\u00e5 en storslagen version av King Kong. Naomi Watts, Adrien Brody och Ja\u2026",
+    "datePublished": "2005-12-14T08:00:00.000Z",
+    "director": [
+        {
+            "@type": "Person",
+            "name": "Peter Jackson"
+        }
+    ],
+    "actor": [
+        {
+            "@type": "Person",
+            "name": "Naomi Watts"
+        },
+        {
+            "@type": "Person",
+            "name": "Jack Black"
+        },
+        {
+            "@type": "Person",
+            "name": "Adrien Brody"
+        }
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/BzycScK-Dbbp9dys74mqBg/1200x675mf.jpg"
+}

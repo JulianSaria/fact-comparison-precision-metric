@@ -1,0 +1,28 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "name": "King Kong",
+    "description": "A down-on-her-luck actress accepts an offer to star in a film shot on a mysterious island. While there, the actress is abducted by natives who offer h\u2026",
+    "datePublished": "2005-12-14T08:00:00.000Z",
+    "director": [
+        {
+            "@type": "Person",
+            "name": "Peter Jackson"
+        }
+    ],
+    "actor": [
+        {
+            "@type": "Person",
+            "name": "Naomi Watts"
+        },
+        {
+            "@type": "Person",
+            "name": "Jack Black"
+        },
+        {
+            "@type": "Person",
+            "name": "Adrien Brody"
+        }
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/BzycScK-Dbbp9dys74mqBg/1200x675mf.jpg"
+}

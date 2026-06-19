@@ -1,0 +1,100 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Book",
+    "additionalType": "Product",
+    "datePublished": "1813-01-28T00:00:00.000Z",
+    "description": "An Apple Books Classic edition.&lt;br /&gt;&lt;br /&gt; Jane Austen\u2019s beloved classic opens with this witty and very memorable line: \u201cIt is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.\u201d With all the twists and turns of a soap opera, &lt;i&gt;Pride and\u2026",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/c2/e4/a1/c2e4a17e-b364-8124-5134-e1ff979c5624/PD-Pride_and_Predjudice-Adj.jpg/1200x630wz.png",
+    "inLanguage": "en-US",
+    "name": "Pride and Prejudice",
+    "numberOfPages": 490,
+    "publisher": "Public Domain",
+    "isPartof": {
+        "@type": "BookSeries",
+        "name": "Apple Books Classics"
+    },
+    "offers": {
+        "@type": "Offer",
+        "category": "free",
+        "price": 0,
+        "priceCurrency": "BRL",
+        "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+            "merchantReturnDays": 0
+        }
+    },
+    "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": 4.6,
+        "reviewCount": 369
+    },
+    "review": [
+        {
+            "@type": "Review",
+            "author": "M\u00e1rcio Lenharo",
+            "name": "Pride And prejudice",
+            "reviewBody": "Jane Austen foi realmente uma grata surpresa pra mim. J\u00e1 ouvi varias men\u00e7\u00f5es ao seu nome, mas nunca me animei a l\u00ea-la. Ler um livro de romance, que foi escrito h\u00e1 mais de 200 anos ? Realmente eu achava que n\u00e3o fazia o meu estilo. Mas, reconhe\u00e7o o quanto eu estava errado a respeito desta maravilhosa autora e de um romance de 2 s\u00e9culos. O andamento da leitura, o prazer das descri\u00e7\u00f5es psicol\u00f3gicas dos personagens e de suas conversas, o racioc\u00ednio a frente de seu tempo da personagem principal, que creio eu ter sido inspirado nela mesma, tudo, do come\u00e7o ao fim, foi espetacular. Cap\u00edtulos curtos, criados com a inten\u00e7\u00e3o de nos prender na leitura e desejar ansiosamente conhecer a vida dos personagens. A diversao de conhecer como era a vida em 1800, as contradi\u00e7\u00f5es daquela \u00e9poca, t\u00e3o diferentes e ao mesmo mesmo tempo t\u00e3o contempor\u00e2neas e similares a muito do que vivemos hoje em sociedade. A alegria de ver como algum dia o caracter do homem foi t\u00e3o importante e reconhecido. Este e um livro que com certeza tenho o prazer de sugerir aos meus amigos. Boa leitura ! Espero que gostem tanto quanto eu.",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 5
+            },
+            "datePublished": "2012-04-29T21:46:54.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "pacsi2",
+            "name": "Marvelous",
+            "reviewBody": "Marvelous",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 5
+            },
+            "datePublished": "2021-09-19T19:42:32.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "Aag55",
+            "name": "Escutem-me",
+            "reviewBody": "Por favor coloquem todos estes livros em portugu\u00eas tamb\u00e9m!",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 4
+            },
+            "datePublished": "2012-04-12T00:57:33.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "The greatest of all books",
+            "name": "The best book ever",
+            "reviewBody": "This is by far my favorite book. There are no words to describe its greatness.",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 5
+            },
+            "datePublished": "2013-06-22T01:13:49.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "Victor Cust",
+            "name": "A Matter of Taste",
+            "reviewBody": "Well, this was one of the classics that I didn\u2019t like.\n\nI understand how this book can be popular, but for me it was, for the most part, a boring experience. \nThe writing is excellent, but the story itself was dull, with nothing interesting happening in the majority of the chapters and with an ending that feels rushed. And even though the protagonist was Elizabeth, I was hoping for more development of the sisters.\n4/10",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 2
+            },
+            "datePublished": "2021-04-17T19:22:10.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "Cris Camacho",
+            "name": "Pride and Prejudice",
+            "reviewBody": "Simplesmente emocionante, rom\u00e2ntico, com um final feliz e t\u00e3o desejado.",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 5
+            },
+            "datePublished": "2012-11-17T03:48:51.000Z"
+        }
+    ]
+}

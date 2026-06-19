@@ -1,0 +1,85 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Book",
+    "additionalType": "Product",
+    "datePublished": "2013-06-04T00:00:00.000Z",
+    "description": "T\u00e9l\u00e9chargez et lisez la version \u00e9lectronique du livre 1984 \u00e9crit par George Orwell sur Apple\u00a0Books. \"De tous les carrefours importants, le visage \u00e0 la moustache noire vous fixait d",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Publication2/v4/78/b2/11/78b2116a-fa4d-44e8-daff-b7cf0f9afdb7/front_cover.jpg/1200x630wz.png",
+    "inLanguage": "fr-FR",
+    "isbn": "9782072446597",
+    "name": "1984",
+    "numberOfPages": 448,
+    "publisher": "Editions Gallimard",
+    "offers": {
+        "@type": "Offer",
+        "price": 9.49,
+        "priceCurrency": "EUR",
+        "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+            "merchantReturnDays": 0
+        }
+    },
+    "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": 4.2,
+        "reviewCount": 170
+    },
+    "review": [
+        {
+            "@type": "Review",
+            "author": "fabi pitch",
+            "name": "Excellent",
+            "reviewBody": "Ce livre va marquer ma vie pour toujours.\nDystopie hallucinante \nVraiment bravo",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 5
+            },
+            "datePublished": "2021-11-24T05:32:26.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "Abtec8651",
+            "name": "Description d\u2019une soci\u00e9t\u00e9 dystopique qui fait r\u00e9fl\u00e9chir",
+            "reviewBody": "La description de la soci\u00e9t\u00e9 est tr\u00e8s int\u00e9ressant et est \u00e0 mon sens le point fort du livre. Cette soci\u00e9t\u00e9 dystopique fait r\u00e9fl\u00e9chir et on recherche des analogies avec notre soci\u00e9t\u00e9 ou le mod\u00e8le d\u2019autres pays. Mais j\u2019ai trouv\u00e9 l\u2019\u00e9criture tr\u00e8s r\u00e9p\u00e9titive et l\u2019histoire semble par moment manquer de logique et de coh\u00e9rence sans avoir un d\u00e9nouement exceptionnel.",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 3
+            },
+            "datePublished": "2023-02-19T00:11:35.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "Lundey29",
+            "name": "1984 de George Orwell",
+            "reviewBody": "Un livre passionnant et terrifiant \u00e0 la fois ! Une proph\u00e9tie, notamment par rapport \u00e0 la perte de la richesse de la langue et du vocabulaire (voir le langage SMS qui en est les pr\u00e9mices !), qui peut mener \u00e0 l'abolition de l'expression d'une pens\u00e9e philosophique profonde et critique ! \u00c9l\u00e9mentaire mon cher Watson ! Alors un petit effort pour ne pas en arriver l\u00e0 !",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 5
+            },
+            "datePublished": "2013-10-10T17:19:29.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "Sayacno",
+            "name": "Trop cher !!!",
+            "reviewBody": "Honte \u00e0 vous pour le prix!",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 1
+            },
+            "datePublished": "2016-08-01T08:46:35.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "cascayoyo2",
+            "name": "Prix honteux",
+            "reviewBody": "Ce livre est excellent est une r\u00e9f\u00e9rence. Par contre le prix, l'un des plus gourmand de tout l'iBookstore, est bien le reflet de la gourmandise des \u00e9diteurs fran\u00e7ais. Qu'elle honte.",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 1
+            },
+            "datePublished": "2013-07-06T21:30:58.000Z"
+        }
+    ]
+}

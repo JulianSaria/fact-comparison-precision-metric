@@ -1,0 +1,18 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Book",
+    "name": "Macbeth",
+    "author": "Shakespeare, William",
+    "publisher": "Zorro Rojo",
+    "datePublished": "2012",
+    "isbn": "978-84-96509-29-0",
+    "numberOfPages": "164",
+    "offers": {
+        "@type": "Offer",
+        "price": "729.00",
+        "url": "https://pendulo.com/libro/macbeth_244987",
+        "priceCurrency": "MXN"
+    },
+    "description": " \u00abNo pienso rendirmepara morder el polvo a los pies del joven Malcolmy ser escarnio de la chusma injuriosa.Aunque el bosque de Birnam venga a Dunsinaney t\u00fa, mi adversario, no nacieras de mujer,luchar\u00e9 hasta el final. Empu\u00f1o mi escudodelante del cuerpo: pega bien, Macduff;maldito el que grite: \u00a1Basta, basta ya!.\u00bbDedicada al rey Jacobo I de Inglaterra, Macbeth es, en palabras de A. W. Schlegel la m\u00e1s vigorosa obra de Shakespeare: \u00abLa poes\u00eda tr\u00e1gica no hab\u00eda producido nada m\u00e1s grandioso ni m\u00e1s terrible\u00bb. Escrita en prosa y en verso hacia 1606, Macbeth profundiza sobre la legitimidad del poder, la ambici\u00f3n humana y los designios del destino, en una de las tragedias m\u00e1s l\u00facidas que el dramaturgo ingl\u00e9s haya legado a la historia de la literatura.La presente edici\u00f3n, ilustrada por el maestro italiano Ferenc Pint\u00e9r cuenta con la notable traducci\u00f3n de \u00c1ngel-Luis Pujante y un luminoso pr\u00f3logo de Jorge Luis Borges. ",
+    "image": "https://pendulo.com/imagenes/9788496/978849650929.GIF"
+}

@@ -1,0 +1,19 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Book",
+    "name": "Washington Square",
+    "author": "James, Henry / Ruzzo, Jonny",
+    "publisher": "Sexto Piso",
+    "datePublished": "2014",
+    "isbn": "978-84-15601-48-7",
+    "numberOfPages": "236",
+    "offers": {
+        "@type": "Offer",
+        "price": "185.00",
+        "url": "https://pendulo.com/libro/washington-square_284014",
+        "availability": "http://schema.org/InStock",
+        "priceCurrency": "MXN"
+    },
+    "description": " Washington Square es quiz\u00e1 la novela m\u00e1s aclamada por la cr\u00edtica de toda la obra de Henry James. Se trata de un agudo an\u00e1lisis y un retrato excepcional de la sociedad neoyorkina del siglo XIX, conseguido a trav\u00e9s del relato de la relaci\u00f3n entre Catherine, una joven mujer que carece de atractivos, y su padre, el d\u00e9spota y rico m\u00e9dico Austin Sloper, que la somete a su permanente desprecio. La relaci\u00f3n que Catherine decide tener con Morris Townsend, un apuesto joven sin escr\u00fapulos que est\u00e1 detr\u00e1s de su fortuna, ser\u00e1 el detonante de los hostigamientos del padre, que dar\u00e1n al traste con todos los planes de la pareja. Compuesta mediante descripciones de gran sutileza y di\u00e1logos elegantes y brillantes, Henry James desnuda magistralmente las convenciones sociales que coartan las libertades personales en una sociedad llena de conformismos. ",
+    "image": "https://pendulo.com/imagenes/9788415/978841560148.GIF"
+}

@@ -1,0 +1,28 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "name": "Suspiria",
+    "description": "A woman accuses a Berlin dance company of witchcraft when she loses the role of lead dancer to an American. Meanwhile, a psychotherapist and a member \u2026",
+    "datePublished": "2018-11-08T08:00:00.000Z",
+    "director": [
+        {
+            "@type": "Person",
+            "name": "Luca Guadagnino"
+        }
+    ],
+    "actor": [
+        {
+            "@type": "Person",
+            "name": "Dakota Johnson"
+        },
+        {
+            "@type": "Person",
+            "name": "Tilda Swinton"
+        },
+        {
+            "@type": "Person",
+            "name": "Mia Goth"
+        }
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/VTG8Aymo_tH0Njnuci3lsA/1200x675mf.jpg"
+}

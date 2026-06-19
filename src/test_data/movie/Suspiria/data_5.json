@@ -1,0 +1,28 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "name": "Suspiria",
+    "description": "En skr\u00e4ckfilm om baletteleven Susie som blir antagen till den v\u00e4rldsber\u00f6mda Markos Academy i Berlin d\u00e4r hon snabbt blir favoritelev hos huvudl\u00e4raren, \u2026",
+    "datePublished": "2018-11-23T08:00:00.000Z",
+    "director": [
+        {
+            "@type": "Person",
+            "name": "Luca Guadagnino"
+        }
+    ],
+    "actor": [
+        {
+            "@type": "Person",
+            "name": "Dakota Johnson"
+        },
+        {
+            "@type": "Person",
+            "name": "Tilda Swinton"
+        },
+        {
+            "@type": "Person",
+            "name": "Mia Goth"
+        }
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/VTG8Aymo_tH0Njnuci3lsA/1200x675mf.jpg"
+}

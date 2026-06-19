@@ -1,0 +1,144 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Book",
+    "additionalType": "Product",
+    "datePublished": "1868-09-29T00:00:00.000Z",
+    "description": "Apple\u00a0Books\uc5d0\uc11c \ub8e8\uc774\uc790 \uba54\uc774 \uc54c\ucf54\ud2b8\uc758 Little Women \uc804\uc790\ucc45 \ubc84\uc804\uc744 \ub2e4\uc6b4\ub85c\ub4dc\ud558\uc5ec \uc77d\uc5b4 \ubcf4\uc138\uc694. An Apple Books Classic edition. Meet the Marches! Louisa May Alcott\u2019s classic in",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Publication123/v4/49/fa/eb/49faebf7-204a-8c61-af4d-1c00f2145330/PD_Little_Women-Adj.jpg/1200x630wz.png",
+    "inLanguage": "en-US",
+    "name": "Little Women",
+    "numberOfPages": 763,
+    "publisher": "Public Domain",
+    "isPartof": {
+        "@type": "BookSeries",
+        "name": "Apple Books Classics"
+    },
+    "offers": {
+        "@type": "Offer",
+        "category": "free",
+        "price": 0,
+        "priceCurrency": "KRW",
+        "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted",
+            "merchantReturnDays": 0
+        }
+    },
+    "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": 3.7,
+        "reviewCount": 113
+    },
+    "review": [
+        {
+            "@type": "Review",
+            "author": "\uc9c4jinn",
+            "name": "I wish this is free;(",
+            "reviewBody": "I cannot buy it cause I do not know it's free;(",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 4
+            },
+            "datePublished": "2019-12-14T03:29:38.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "\ud55c\uae00 \uc0ac\ub791 \ud584\ucc0c",
+            "name": "\ud760...",
+            "reviewBody": "\uc81c\uac00 \uc88b\uc544\ud558\ub294 \ucc45\uc774\ub77c \uad1c\ucc2e\ub124\uc694.\n\uadfc\ub370 \ud55c\uad6d\uc5b4 \ucc45\ub3c4 \ubcf4\uace0\uc2f6\uc5b4\uc694...",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 3
+            },
+            "datePublished": "2024-02-21T02:36:43.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "\ucc45 \uc77d\ub294 \ubbf8\ud0a4",
+            "name": "\uc774\uac70 \uc791\uc740 \uc544\uc528\ub4e4 \uc778\uac00\uc694?",
+            "reviewBody": "\uc81c\uac00 \ub9ac\ubdf0 \ubcf4\ub2c8\uae4c \uc7ac\ubc0c\ub2e4\ub294 \uae00\uc774 \uc5c6\uc5b4\uc11c\u2026\n\uc81c\uac00 \ub3c8\uc774 \uc5c6\uc5b4\uc11c \uc0d8\ud50c\uc744 \ubd24\ub294\ub370, \uc800\ub3c4 \uc601\uc720 \ub098\uc624\uace0 \uc601\uc5b4 \uc798\ud558\uc9c4 \ubabb\ud574\ub3c4 \uc880 \ud558\uac70\ub4e0\uc694?\n\uadfc\ub370 \uc774\uac70 \ub2e8\uc5b4 \ucc3e\ub290\ub77c \uc624\ub798 \uac78\ub838\uc5b4\uc694 \u3160\u3160\n\uc774\uac70 \ud55c\uad6d\uc5b4\ub3c4 \ud558\uac8c \ud574\uc8fc\uc138\uc694 \u3160\u3160\n\ubb34\uc2a8 \ub73b\uc778\uc9c0 \uc77c\ub3c4 \ubaa8\ub974\uaca0\uc5b4\uc694 \u3160\u3160\u3160",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 3
+            },
+            "datePublished": "2021-06-20T06:50:05.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "\uc7ac\ubc0b\ub2e4...",
+            "name": "\ud55c\uad6d\uc5b4\ub97c \uc6d0\ud574\uc694",
+            "reviewBody": "\ud55c\uad6d\uc5b4\ub85c \ub41c \ucc45\ub3c4 \uc54c\ub824\uc8fc\uc138\uc694.\n\uc601\uc5b4 \ubabb\ud558\ub294 \ud55c\uad6d\uc0ac\ub78c\ub3c4 \uc560\ud50c \uc9c4\uc9dc \ub9ce\uc774 \uc4f0\ub294\ub370 \uc548\ub41c\ub2e4\ub2c8...",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 2
+            },
+            "datePublished": "2021-03-07T09:49:44.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "\ud55c\uad6d\uc5d0 \uc0ac\ub294 \ud55c\uad6d\uc778",
+            "name": "\uc800\ub9cc \uadf8\ub7f0\uac00\uc694?",
+            "reviewBody": "2338\ucabd \uae00\uc528\uac00 \uc798\ub824 \uc788\uc5b4\uc694",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 5
+            },
+            "datePublished": "2020-08-04T16:30:46.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "\ud6c4\ub77c\uc774\uc5b4\uc6b0",
+            "name": "\uc81c\ubc1c....",
+            "reviewBody": "\ud55c\uad6d\uc5b4\ub85c \ud574\uc8fc\uc138\uc694..\uc81c\ubc1c..",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 3
+            },
+            "datePublished": "2020-03-19T09:28:09.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "\uc0ac\uc2e4 \ub098 \ud55c\uad6d\uc778\u314b",
+            "name": "\uc5ec\ub7ec\ubd84 \uc774\uac70 \ubb34\ub8cc\uc5d0\uc694",
+            "reviewBody": "\ub313\uae00\uc5d0 \ubb34\ub8cc\ub0d0\uace0 \ubb3c\uc5b4\ubcf4\ub294\uac8c \ub9ce\uae38\ub798..",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 5
+            },
+            "datePublished": "2020-02-29T12:59:09.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "\ub9ac\ud2c0 MC \uac00\ub098",
+            "name": "\uc601\uc5b4\ub9cc..?",
+            "reviewBody": "\ud55c\uad6d\uc5b4\ub85c\ub294 \uc548 \ub418\ub098\uc694...?",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 3
+            },
+            "datePublished": "2020-01-29T14:00:44.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "000000000000\u314f",
+            "name": "\uc774\uac70 \ubb34\ub8cc\uc5d0\uc694?",
+            "reviewBody": "\ubb34\ub8cc \ub9de\ub098\uc694?",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 3
+            },
+            "datePublished": "2019-06-15T05:26:23.000Z"
+        },
+        {
+            "@type": "Review",
+            "author": "\uc610\u3141",
+            "name": "\uc774\uac70 \uacf5\uc9dc\uc5d0\uc694 ?",
+            "reviewBody": "\uc774\uac70 \uacf5\uc9dc\uc5d0\uc694 ?",
+            "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": 5
+            },
+            "datePublished": "2019-11-09T12:18:19.000Z"
+        }
+    ]
+}

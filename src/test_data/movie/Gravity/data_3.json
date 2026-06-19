@@ -1,0 +1,28 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "name": "Gravity",
+    "description": "Sandra Bullock plays a brilliant medical engineer on her first shuttle mission, with George Clooney as a veteran astronaut in command of his last flig\u2026",
+    "datePublished": "2013-10-04T00:00:00.000Z",
+    "director": [
+        {
+            "@type": "Person",
+            "name": "Alfonso Cuar\u00f3n"
+        }
+    ],
+    "actor": [
+        {
+            "@type": "Person",
+            "name": "Sandra Bullock"
+        },
+        {
+            "@type": "Person",
+            "name": "George Clooney"
+        },
+        {
+            "@type": "Person",
+            "name": "Ed Harris"
+        }
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/4lsaO8JNWYAYhLWjybq5vw/1200x675mf.jpg"
+}

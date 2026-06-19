@@ -1,0 +1,86 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "name": "Aladdin",
+    "image": {
+        "@type": "ImageObject",
+        "url": "https://br.web.img3.acsta.net/pictures/210/506/21050616_20131017211827208.jpg"
+    },
+    "duration": "PT01H30M00S",
+    "genre": [
+        "Anima\u00e7\u00e3o",
+        "Com\u00e9dia Musical",
+        "Romance"
+    ],
+    "description": "Ap\u00f3s o sult\u00e3o ordenar que sua filha, a princesa Jasmine, ache um marido rapidamente, ela foge do pal\u00e1cio. Jasmine encontra um tipo meio malandro, Aladdin, que conquista seu cora\u00e7\u00e3o. Por\u00e9m ambos s\u00e3o achados pelos guardas de Jafar, o vizir do sult\u00e3o. Jafar criou um feiti\u00e7o para dominar o sult\u00e3o, se casar com Jasmine e se tornar ele mesmo o sult\u00e3o. Al\u00e9m disto finge que cometeu um engano e mandou decapitar Aladdin, que na verdade est\u00e1 vivo, pois Jafar precisa dele para conseguir uma l\u00e2mpada m\u00e1gica, que \u00e9 a morada de um poderoso g\u00eanio. Mas o plano de Jafar falha, pois Aladdin fica com a l\u00e2mpada gra\u00e7as a interven\u00e7\u00e3o de um pequeno macaco, Abu, seu fiel mascote. Quando descobre que h\u00e1 na l\u00e2mpada um g\u00eanio poderoso, que pode se transformar em qualquer pessoa ou coisa e que lhe conceder\u00e1 tr\u00eas desejos, Aladdin planeja us\u00e1-los para conquistar Jasmine, sem imaginar que Jafar \u00e9 um diab\u00f3lico inimigo, que precisa ser detido.",
+    "director": [
+        {
+            "@type": "Person",
+            "url": "https://www.adorocinema.com/personalidades/personalidade-16673/",
+            "name": "John Musker"
+        },
+        {
+            "@type": "Person",
+            "url": "https://www.adorocinema.com/personalidades/personalidade-16674/",
+            "name": "Ron Clements"
+        }
+    ],
+    "creator": [
+        {
+            "@type": "Person",
+            "name": "Ron Clements"
+        },
+        {
+            "@type": "Person",
+            "name": "John Musker"
+        },
+        {
+            "@type": "Person",
+            "name": "Ted Elliott"
+        },
+        {
+            "@type": "Person",
+            "name": "Terry Rossio"
+        },
+        {
+            "@type": "Person",
+            "name": "Burny Mattinson"
+        }
+    ],
+    "musicBy": [
+        {
+            "@type": "Person",
+            "name": "Alan Menken"
+        },
+        {
+            "@type": "Person",
+            "name": "Howard Ashman"
+        },
+        {
+            "@type": "Person",
+            "name": "Tim Rice"
+        }
+    ],
+    "trailer": {
+        "@type": "VideoObject",
+        "name": "Aladdin Trailer Original",
+        "description": "Aladdin Trailer Original",
+        "thumbnailUrl": "https://br.web.img3.acsta.net/r_640_360/videothumbnails/195/355/19535558_20131015221242918.jpg",
+        "thumbnail": {
+            "@type": "ImageObject",
+            "contentUrl": "https://br.web.img3.acsta.net/r_640_360/videothumbnails/195/355/19535558_20131015221242918.jpg"
+        },
+        "uploadDate": "2013-10-15",
+        "duration": "PT00H02M50S",
+        "embedUrl": "https://player.adorocinema.com/19535558.html",
+        "url": "https://www.adorocinema.com/filmes/filme-8640/trailer-19535558/"
+    },
+    "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4,5",
+        "ratingCount": "757",
+        "reviewCount": "25",
+        "bestRating": "5",
+        "worstRating": "0,5"
+    }
+}

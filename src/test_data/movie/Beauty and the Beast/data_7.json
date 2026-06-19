@@ -1,0 +1,32 @@
+{
+    "@context": "https://schema.org",
+    "@type": "Movie",
+    "name": "Beauty and the Beast",
+    "description": "An arrogant young prince (Robby Benson) and his castle's servants fall under the spell of a wicked enchantress, who turns him into the hideous Beast u\u2026",
+    "datePublished": "1991-11-13T08:00:00.000Z",
+    "director": [
+        {
+            "@type": "Person",
+            "name": "Gary Trousdale"
+        },
+        {
+            "@type": "Person",
+            "name": "Kirk Wise"
+        }
+    ],
+    "actor": [
+        {
+            "@type": "Person",
+            "name": "Paige O'Hara"
+        },
+        {
+            "@type": "Person",
+            "name": "Robby Benson"
+        },
+        {
+            "@type": "Person",
+            "name": "Richard White"
+        }
+    ],
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/KZr_z65gTWpe_vPKcGlRAg/1200x675mf.jpg"
+}

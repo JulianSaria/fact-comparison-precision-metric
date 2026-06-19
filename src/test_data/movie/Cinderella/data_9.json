@@ -1,0 +1,13 @@
+{
+    "@context": "http://schema.org",
+    "@type": "Movie",
+    "name": "Cinderella",
+    "director": "Nadezhda Kosheverova,Mikhail Shapiro",
+    "headline": "Cinderella",
+    "text": "Based on a classic fairytale &quot;Cinderella&quot; brilliantly adapted by Yevgeni Shvarts.",
+    "datePublished": "1947-05-16T00:00:00Z",
+    "image": [
+        "http://image.tmdb.org/t/p/w780/zM0bkuDgERSRkbbnVC8HLnM9vRV.jpg"
+    ],
+    "url": "https://www.moviesom.com/moviesom.php?tmdbMovieId=42651&description=Keep track of how often you've watched a movie or series, your collection of shows or flicks on Blu-rays, DVDs other types of media or whom you lend it to. Take notes for your favorite detective series and more."
+}
